@@ -244,7 +244,7 @@ export const Content = () => {
           <div className="card shadow border-0 h-100">
 
             <img
-              src="/Img/audifonos-beige-inalambricos-tipo-diadema-sony-wh-ch520-3-27242925489.webp"
+              src="https://panamericana.vtexassets.com/arquivos/ids/493046/audifonos-beige-inalambricos-tipo-diadema-sony-wh-ch520-3-27242925489.jpg?v=638187165221930000"
               className="card-img-top"
               style={{ height: "220px", objectFit: "cover" }}
             />
@@ -293,7 +293,7 @@ export const Content = () => {
           <div className="card shadow border-0 h-100">
 
             <img
-              src="/Img/Lenovo_Tab_M10_Plus_Gen_3_tablet_sale.webp"
+              src="https://www.mipcparquecentral.com/cdn/shop/files/Lenovo_Tab_M10_Plus_Gen_3_tablet_sale.jpg?v=1733783387"
               className="card-img-top"
               style={{ height: "220px", objectFit: "cover" }}
             />
@@ -342,7 +342,8 @@ export const Content = () => {
           <div className="card shadow border-0 h-100">
 
             <img
-              src="/Img/Camara_CANON_SX70_HS_Super_Zoom_1.webp"
+              src="https://metrocamaras.com/cdn/shop/files/Camara_CANON_SX70_HS_Super_Zoom_1.png?v=1720879934
+              "
               className="card-img-top"
               style={{ height: "220px", objectFit: "cover" }}
             />

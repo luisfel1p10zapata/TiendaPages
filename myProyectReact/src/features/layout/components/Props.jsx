@@ -35,7 +35,7 @@ export const Props = () => {
 
         <div style={{ textAlign: "center" }}>
           <img
-            src="/Img/Bachira.jpg"
+            src="https://i.pinimg.com/736x/49/36/12/4936120b982fa7b32a408fe14af4208f.jpg"
             alt="Bachira"
             style={{
               width: "130px",
@@ -49,7 +49,7 @@ export const Props = () => {
 
         <div style={{ textAlign: "center" }}>
           <img
-            src="Img/Oma.jpg"
+            src="https://i.pinimg.com/736x/f0/75/a8/f075a8d635627abd3571e2dbe50c3815.jpg"
             alt="Aklilu Lemma"
             style={{
               width: "130px",
@@ -63,7 +63,7 @@ export const Props = () => {
 
         <div style={{ textAlign: "center" }}>
           <img
-            src="Img/Tokyo.jpg"
+            src="https://i.pinimg.com/1200x/5b/5c/13/5b5c133297a0d72f14f583892a0ec2f1.jpg"
             alt="Lin Lanying"
             style={{
               width: "130px",
